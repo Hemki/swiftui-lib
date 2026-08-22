@@ -7,6 +7,7 @@ const config = {
   output: 'export',
   trailingSlash: true,
   reactStrictMode: true,
+  basePath: '/swiftui-lib',
 };
 
 export default withMDX(config);
