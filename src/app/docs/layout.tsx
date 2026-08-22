@@ -1,11 +1,11 @@
 import { source } from '@/lib/source';
-import { DocsLayout } from 'fumadocs-ui/layouts/docs';
 import { baseOptions } from '@/lib/layout.shared';
+import { GlassLayout } from 'fumadocs-ui/layouts/glass';
 
 export default function Layout({ children }: LayoutProps<'/docs'>) {
   return (
-    <DocsLayout tree={source.getPageTree()} {...baseOptions()}>
+    <GlassLayout tree={source.getPageTree()} {...baseOptions()}>
       {children}
-    </DocsLayout>
+    </GlassLayout>
   );
 }
