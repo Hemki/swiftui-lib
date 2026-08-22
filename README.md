@@ -1,5 +1,11 @@
 # swiftui-lib
 
+[![CI](https://github.com/Hemki/swiftui-lib/actions/workflows/ci.yml/badge.svg)](https://github.com/Hemki/swiftui-lib/actions/workflows/ci.yml)
+
+[![License](https://img.shields.io/github/license/Hemki/swiftui-lib)](LICENSE)
+
+[![GitHub stars](https://img.shields.io/github/stars/Hemki/swiftui-lib)](https://github.com/Hemki/swiftui-lib/stargazers)
+
 This is a Next.js application generated with
 [Create Fumadocs](https://github.com/fuma-nama/fumadocs).
 
