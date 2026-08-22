@@ -8,8 +8,7 @@ const config = {
   output: "export",
   trailingSlash: true,
   reactStrictMode: true,
-
-  basePath: process.env.NODE_ENV === "production" ? "/swiftui-lib" : "",
+  basePath: process.env.NEXT_PUBLIC_BASE_PATH ?? '',
 };
 
 export default withMDX(config);
